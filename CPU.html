@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CPU Compiler</title>
+	<link rel="stylesheet" href="CPU.css">
+</head>
+
+<body>
+
+	<p>Type your code below.</p>
+
+	<textarea id="Input" placeholder="Type/paste code to compile"></textarea>
+	<br>
+	<button id="Compile" onclick="Compile();">Compile</button>
+	<button id="GetJSfunc" onclick="GetJSFunc();">Get JS Function</button>
+	<button id="GetMachineCode" onclick="GetMachineCode();">Get Machine Code</button>
+	<button id="CopyBtn" onclick="Copy();">Copy</button>
+	<br>
+	<span id="OutputLabel">Result:</span>
+	<div id="Output">Your result will appear here...</div>
+	<div id="Status">System Ready</div>
+
+	<script src="CPU.js"></script>
+</body>
+
+</html>
